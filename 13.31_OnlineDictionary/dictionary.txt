@@ -1,0 +1,249 @@
+java:A high-level, object-oriented programming language.
+socket:An endpoint for sending or receiving data across a network.
+server:A program that listens for and responds to client requests.
+client:A program that initiates a request to a server.
+protocol:A set of rules governing data exchange between systems.
+index:A data structure that improves the speed of data retrieval.
+udp:A connectionless transport protocol that does not guarantee delivery.
+tcp:A connection-oriented transport protocol that guarantees reliable delivery.
+ip:A unique address that identifies a device on a network.
+dns:A system that translates domain names into IP addresses.
+firewall:A security system that monitors and controls network traffic.
+router:A device that forwards data packets between networks.
+bandwidth:The maximum rate of data transfer across a network path.
+latency:The time delay before data transfer begins after an instruction.
+encryption:The process of converting data into a coded form to prevent unauthorized access.
+api:A set of rules that allows different software applications to communicate.
+hashmap:A data structure that maps keys to values using a hash function for fast lookup.
+algorithm:A step-by-step procedure for solving a problem or completing a task.
+bug:An error or flaw in a program that causes incorrect or unexpected results.
+debug:The process of finding and fixing errors in software.
+cache:A temporary storage area that speeds up future requests for the same data.
+thread:A lightweight unit of execution within a program.
+cloud:Computing resources delivered over the internet rather than stored locally.
+git:A version control system for tracking changes in source code.
+compiler:A program that translates source code into machine code.
+interpreter:A program that executes code directly without compiling it first.
+variable:A named storage location that holds a value in a program.
+function:A reusable block of code that performs a specific task.
+recursion:A technique where a function calls itself to solve a problem.
+array:A fixed-size collection of elements stored in contiguous memory.
+linkedlist:A data structure where elements point to the next element in sequence.
+stack:A data structure that follows last-in-first-out order.
+queue:A data structure that follows first-in-first-out order.
+tree:A hierarchical data structure with a root and child nodes.
+graph:A data structure consisting of nodes connected by edges.
+database:An organized collection of structured data.
+sql:A language used to manage and query relational databases.
+nosql:A type of database that stores data in non-tabular formats.
+json:A lightweight data format used for exchanging data between systems.
+xml:A markup language used to store and transport structured data.
+html:A markup language used to structure content on web pages.
+css:A language used to style and layout web pages.
+javascript:A scripting language used to add interactivity to web pages.
+python:A high-level, general-purpose programming language.
+framework:A pre-built structure of code that supports application development.
+library:A collection of reusable code that developers can call upon.
+repository:A storage location for a project's code and version history.
+branch:A separate line of development within a version control system.
+merge:The process of combining changes from different branches.
+commit:A saved snapshot of changes in a version control system.
+middleware:Software that connects different applications or services.
+backend:The server-side part of an application that handles logic and data.
+frontend:The client-side part of an application that users interact with.
+fullstack:Covering both frontend and backend development.
+deployment:The process of releasing software to a live environment.
+container:A lightweight, portable unit that packages software and its dependencies.
+docker:A platform used to build, ship, and run containers.
+kubernetes:A system for automating deployment and scaling of containerized applications.
+virtualization:The creation of virtual versions of computing resources.
+hypervisor:Software that creates and manages virtual machines.
+loadbalancer:A device or service that distributes network traffic across servers.
+proxy:An intermediary server that forwards requests between clients and servers.
+vpn:A service that creates a secure, encrypted connection over a network.
+ssl:A protocol that encrypts data transmitted between a client and server.
+https:A secure version of HTTP that encrypts communication.
+cookie:A small piece of data stored by a browser to remember information.
+session:A period of interaction between a user and a system.
+authentication:The process of verifying a user's identity.
+authorization:The process of determining what an authenticated user can access.
+token:A piece of data used to verify identity or grant access.
+oauth:A protocol that allows secure access delegation without sharing passwords.
+webhook:An HTTP callback triggered by an event in another system.
+microservice:A small, independent service that performs a specific business function.
+monolith:A single, unified application where all components are interconnected.
+scalability:The ability of a system to handle increasing amounts of work.
+concurrency:The ability of a system to handle multiple tasks at once.
+parallelism:Executing multiple computations simultaneously.
+deadlock:A situation where processes are stuck waiting on each other indefinitely.
+racecondition:A bug caused by unpredictable timing between concurrent operations.
+packet:A unit of data transmitted over a network.
+bytecode:Compiled code that runs on a virtual machine rather than hardware directly.
+ephemeral:Lasting for a very short time.
+ubiquitous:Present or found everywhere.
+serendipity:A pleasant surprise or fortunate accident.
+resilience:The ability to recover quickly from difficulties.
+pragmatic:Dealing with things sensibly and realistically.
+ambiguous:Open to more than one interpretation.
+eloquent:Fluent and persuasive in speaking or writing.
+meticulous:Showing great attention to detail.
+tenacity:The quality of being persistent and determined.
+candid:Truthful and straightforward.
+austere:Severe or strict in manner or appearance.
+benevolent:Well-meaning and kindly.
+cryptic:Having a meaning that is mysterious or obscure.
+diligent:Showing care and conscientiousness in one's work.
+empathy:The ability to understand and share the feelings of others.
+fortitude:Courage in facing pain or adversity.
+gregarious:Fond of company and sociable.
+humility:A modest view of one's own importance.
+inevitable:Certain to happen and unavoidable.
+juxtaposition:The placement of two things side by side for contrast.
+kinetic:Relating to or resulting from motion.
+lethargy:A lack of energy and enthusiasm.
+melancholy:A deep, persistent feeling of sadness.
+nostalgia:A sentimental longing for the past.
+obsolete:No longer produced or used; outdated.
+paradox:A statement that contradicts itself yet may be true.
+quintessential:Representing the most perfect example of a quality.
+solitude:The state of being alone, often by choice.
+tranquil:Calm and peaceful, without disturbance.
+unprecedented:Never having happened before.
+vivid:Producing powerful feelings or sharp images in the mind.
+whimsical:Playfully quaint or fanciful.
+xenophobia:Fear or dislike of people from other countries.
+yearning:An intense feeling of longing for something.
+zealous:Showing great energy or enthusiasm for a cause.
+abundant:Existing in large quantities.
+brevity:Conciseness in expression.
+coherent:Logical and consistent.
+dynamic:Characterized by constant change or progress.
+enigma:A person or thing that is mysterious or hard to understand.
+frivolous:Not having any serious purpose or value.
+genuine:Truly what something is said to be; authentic.
+hypothesis:A proposed explanation made on limited evidence.
+impeccable:In accordance with the highest standards; flawless.
+jubilant:Feeling or expressing great happiness and triumph.
+lucid:Clear and easy to understand.
+mundane:Lacking interest or excitement; ordinary.
+notorious:Famous for some bad quality or deed.
+ominous:Giving the impression that something bad is about to happen.
+perpetual:Never ending or changing.
+quaint:Attractively unusual or old-fashioned.
+relentless:Oppressively constant and persistent.
+surreal:Having the qualities of surrealism; bizarre.
+tedious:Too long, slow, or dull; tiresome.
+unanimous:Fully in agreement.
+volatile:Liable to change rapidly and unpredictably.
+wistful:Having a feeling of vague yearning.
+zenith:The time at which something is most powerful or successful.
+accolade:An award or recognition of merit.
+benign:Gentle and kindly; not harmful.
+catalyst:Something that causes change or action.
+discern:To perceive or recognize something clearly.
+exuberant:Filled with energy, excitement, and cheerfulness.
+facade:An outward appearance that is maintained to conceal a less pleasant reality.
+gratitude:The quality of being thankful.
+harmonious:Forming a pleasing or consistent whole.
+innate:Inborn; natural rather than learned.
+jeopardy:Danger of loss, harm, or failure.
+lament:To express sorrow or regret.
+nuance:A subtle difference in meaning or expression.
+oblivious:Not aware of or concerned about what is happening.
+placid:Calm and peaceful, with little movement.
+quizzical:Indicating mild or amused puzzlement.
+robust:Strong and healthy; vigorous.
+scrutiny:Critical observation or examination.
+turbulent:Characterized by conflict, disorder, or confusion.
+unwavering:Steady and not changing.
+versatile:Able to adapt to many different functions or situations.
+wary:Feeling or showing caution about possible dangers.
+abrupt:Sudden and unexpected.
+boisterous:Noisy, energetic, and cheerful.
+candor:The quality of being open and honest.
+diligence:Careful and persistent effort.
+elaborate:Involving many carefully arranged parts or details.
+fastidious:Very attentive to detail and accuracy.
+grueling:Extremely tiring and demanding.
+hindrance:An obstruction or thing that delays progress.
+illustrious:Well known and admired for past achievements.
+jovial:Cheerful and friendly.
+keen:Having a sharp interest or enthusiasm.
+luminous:Bright or shining, especially in the dark.
+malleable:Easily influenced or shaped.
+nonchalant:Feeling or appearing casually calm or unconcerned.
+opulent:Ostentatiously rich and luxurious.
+prudent:Acting with care and thought for the future.
+querulous:Complaining in a petulant or whining manner.
+reticent:Not revealing one's thoughts or feelings readily.
+sagacious:Showing keen mental discernment and wisdom.
+tantamount:Equivalent in seriousness or value to something.
+unequivocal:Leaving no doubt; unambiguous.
+vexing:Causing annoyance or worry.
+rizz:Charisma or the ability to attract someone through charm and conversation.
+sus:Suspicious or questionable behavior.
+bet:An affirmative response meaning yes or okay.
+nocap:A phrase used to emphasize that something said is true, not an exaggeration.
+glowup:A significant positive transformation in appearance or confidence.
+slay:To do something exceptionally well or look exceptionally good.
+mid:Average or unimpressive, neither good nor bad.
+ghosted:Suddenly cutting off all communication with someone without explanation.
+vibecheck:An informal assessment of someone's mood or energy.
+delulu:Delusional, often used playfully about unrealistic beliefs or hopes.
+gyatt:An exclamation used to express strong reaction to someone's appearance.
+skibidi:A nonsensical slang term popularized through internet meme culture.
+ick:A sudden feeling of disgust or being turned off by someone.
+maincharacter:Acting as though one is the protagonist of their own life story.
+npc:Used to describe someone perceived as bland, predictable, or lacking individuality.
+gg:An acronym for good game, used to acknowledge the end of a match.
+fr:An abbreviation for for real, used to express sincerity or agreement.
+bruh:An exclamation expressing disbelief, frustration, or amusement.
+cap:A lie or exaggeration.
+drip:Stylish or trendy clothing and overall appearance.
+fam:A close friend or group of friends treated like family.
+finsta:A fake or secondary Instagram account for a smaller audience.
+flex:To show off or boast about something.
+goat:An acronym for greatest of all time.
+hitsdifferent:Used to describe something that feels uniquely impactful in a given moment.
+lowkey:Mildly or secretly, used to downplay a statement.
+highkey:Openly or obviously, the opposite of lowkey.
+mood:Used to express strong relatability to a feeling or situation.
+periodt:Used to emphasize finality or certainty about a statement.
+salty:Bitter or upset about something, often excessively.
+savage:Brutally honest, fierce, or impressively bold.
+shade:A subtle or indirect insult.
+simp:Someone who shows excessive devotion to someone they like.
+snatched:Looking extremely good, often referring to appearance or styling.
+stan:An extremely devoted fan of a person or thing.
+tea:Gossip or interesting information.
+thirsty:Showing excessive desire or desperation for attention.
+valid:Acceptable, reasonable, or worthy of respect.
+yeet:To throw something with force, or an exclamation of excitement.
+extra:Overly dramatic or excessive in behavior.
+basic:Unoriginal or mainstream, lacking individuality.
+clout:Influence or fame, especially on social media.
+cringe:Something that causes embarrassment or discomfort to witness.
+deadass:Used to emphasize seriousness or sincerity.
+dope:Excellent or impressive.
+facts:Used to agree strongly with a statement.
+fire:Excellent or extremely impressive.
+hype:Excitement or enthusiastic anticipation about something.
+iconic:Extremely memorable or culturally significant.
+janky:Of poor quality or unreliable.
+karen:A term for someone perceived as entitled or excessively demanding.
+lit:Exciting, excellent, or full of energy.
+oof:An exclamation of sympathy or mild distress.
+pog:An expression of excitement, often used in gaming contexts.
+receipts:Evidence or proof of something, often a past statement or action.
+shook:Feeling shocked or surprised.
+sketchy:Suspicious, untrustworthy, or unreliable.
+snack:A term used to describe someone considered very attractive.
+spill:To reveal information, often gossip.
+squad:A close group of friends.
+swag:Confidence and style.
+tbh:An abbreviation for to be honest.
+triggered:Provoked into an intense emotional reaction.
+vibey:Having a pleasant or relaxed atmosphere.
+woke:Being aware of and attentive to social issues.
+yolo:An acronym for you only live once, used to justify a bold action.
+zaddy:An attractive, stylish, and confident man.
